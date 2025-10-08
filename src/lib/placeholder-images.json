@@ -1,3 +1,76 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "movie_poster_1",
+      "description": "Poster for Inception",
+      "imageUrl": "https://picsum.photos/seed/1/500/750",
+      "imageHint": "sci-fi thriller"
+    },
+    {
+      "id": "movie_poster_2",
+      "description": "Poster for The Dark Knight",
+      "imageUrl": "https://picsum.photos/seed/2/500/750",
+      "imageHint": "superhero action"
+    },
+    {
+      "id": "movie_poster_3",
+      "description": "Poster for Interstellar",
+      "imageUrl": "https://picsum.photos/seed/3/500/750",
+      "imageHint": "space exploration"
+    },
+    {
+      "id": "movie_poster_4",
+      "description": "Poster for Parasite",
+      "imageUrl": "https://picsum.photos/seed/4/500/750",
+      "imageHint": "dark comedy"
+    },
+    {
+      "id": "movie_poster_5",
+      "description": "Poster for The Matrix",
+      "imageUrl": "https://picsum.photos/seed/5/500/750",
+      "imageHint": "cyberpunk action"
+    },
+    {
+      "id": "movie_poster_6",
+      "description": "Poster for Pulp Fiction",
+      "imageUrl": "https://picsum.photos/seed/6/500/750",
+      "imageHint": "crime film"
+    },
+    {
+      "id": "movie_poster_7",
+      "description": "Poster for Forrest Gump",
+      "imageUrl": "https://picsum.photos/seed/7/500/750",
+      "imageHint": "drama comedy"
+    },
+    {
+      "id": "movie_poster_8",
+      "description": "Poster for The Lord of the Rings",
+      "imageUrl": "https://picsum.photos/seed/8/500/750",
+      "imageHint": "fantasy adventure"
+    },
+    {
+      "id": "movie_poster_9",
+      "description": "Poster for Spirited Away",
+      "imageUrl": "https://picsum.photos/seed/9/500/750",
+      "imageHint": "anime fantasy"
+    },
+    {
+      "id": "movie_poster_10",
+      "description": "Poster for Gladiator",
+      "imageUrl": "https://picsum.photos/seed/10/500/750",
+      "imageHint": "historical drama"
+    },
+    {
+      "id": "movie_poster_11",
+      "description": "Poster for The Shawshank Redemption",
+      "imageUrl": "https://picsum.photos/seed/11/500/750",
+      "imageHint": "prison drama"
+    },
+    {
+      "id": "movie_poster_12",
+      "description": "Poster for The Godfather",
+      "imageUrl": "https://picsum.photos/seed/12/500/750",
+      "imageHint": "mafia crime"
+    }
+  ]
 }

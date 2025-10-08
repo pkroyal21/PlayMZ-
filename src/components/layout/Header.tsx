@@ -26,7 +26,7 @@ export default function Header() {
   return (
     <header className={cn(
       "sticky top-0 z-30 flex h-auto flex-col items-center gap-4 border-b px-4 pb-2 pt-4 transition-colors duration-300 md:px-6 md:pt-4",
-      isHomePage && !isScrolled ? 'bg-transparent border-transparent' : 'bg-background/95 backdrop-blur-sm border-border'
+      isHomePage && !isScrolled ? 'bg-transparent border-transparent' : 'bg-background/80 backdrop-blur-md border-border'
     )}>
         <div className="flex w-full items-center justify-between">
           <SidebarTrigger className="md:hidden" />

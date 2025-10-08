@@ -21,7 +21,7 @@ export default async function Home() {
       </h1>
 
       <div className="mb-12">
-        <h2 className="font-headline text-2xl font-bold mb-4">Trending Now</h2>
+        <h2 className="font-headline text-2xl font-bold mb-4">Latest Trending Movies</h2>
         <Carousel
           opts={{
             align: 'start',

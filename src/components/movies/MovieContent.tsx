@@ -23,7 +23,6 @@ export default function MovieContent({ movies, showTrending = true }: MovieConte
     <>
       {showTrending && (
         <div className="mb-12">
-          <h2 className="font-headline text-2xl font-bold mb-4">Latest Trending Movies</h2>
           <Carousel
             opts={{
               align: 'start',

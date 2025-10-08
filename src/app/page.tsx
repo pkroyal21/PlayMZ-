@@ -9,6 +9,7 @@ import {
   CarouselPrevious,
 } from '@/components/ui/carousel';
 import MovieCard from '@/components/movies/MovieCard';
+import FilteredMovieList from '@/components/movies/FilteredMovieList';
 
 export default async function Home() {
   const movies: Movie[] = await getMovies();
@@ -48,7 +49,7 @@ export default async function Home() {
         <h2 className="font-headline text-2xl font-bold mb-4">
           All Movies
         </h2>
-        <MovieList movies={movies} />
+        <FilteredMovieList movies={movies} />
       </div>
     </div>
   );

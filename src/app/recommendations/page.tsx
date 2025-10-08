@@ -8,7 +8,7 @@ import { getRecommendationsAction } from '@/lib/actions';
 import { useToast } from '@/hooks/use-toast';
 import { searchMovies } from '@/lib/firebase';
 import type { Movie } from '@/lib/types';
-import MovieList from '@/components/movies/MovieList';
+import FilteredMovieList from '@/components/movies/FilteredMovieList';
 import { Skeleton } from '@/components/ui/skeleton';
 import { useRouter } from 'next/navigation';
 import { Sparkles } from 'lucide-react';
@@ -115,7 +115,7 @@ export default function RecommendationsPage() {
       {recommendedMovies && (
         <div>
           <h2 className="font-headline text-2xl font-bold mb-4">Your Recommendations</h2>
-          <MovieList movies={recommendedMovies} />
+          <FilteredMovieList movies={recommendedMovies} />
         </div>
       )}
     </div>

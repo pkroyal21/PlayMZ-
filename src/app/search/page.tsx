@@ -1,4 +1,4 @@
-import MovieList from '@/components/movies/MovieList';
+import FilteredMovieList from '@/components/movies/FilteredMovieList';
 import { searchMovies } from '@/lib/firebase';
 import type { Movie } from '@/lib/types';
 import { Suspense } from 'react';
@@ -6,7 +6,10 @@ import { Skeleton } from '@/components/ui/skeleton';
 
 async function SearchResults({ query }: { query: string }) {
   const movies = await searchMovies(query);
-  return <MovieList movies={movies} />;
+  if (movies.length === 0) {
+    return <p className="text-muted-foreground">No movies found for &quot;{query}&quot;.</p>;
+  }
+  return <FilteredMovieList movies={movies} />;
 }
 
 function SearchSkeleton() {

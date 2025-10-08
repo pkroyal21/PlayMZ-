@@ -48,7 +48,7 @@ export default function AppSidebar() {
         <Link href="/" className="flex items-center gap-2">
           <Clapperboard className="w-8 h-8 text-primary" />
           <h1 className="font-headline text-2xl font-bold group-data-[collapsible=icon]:hidden">
-            CineStream
+            PlayMZ
           </h1>
         </Link>
       </SidebarHeader>

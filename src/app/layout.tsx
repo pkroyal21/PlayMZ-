@@ -5,7 +5,7 @@ import { AuthProvider } from '@/context/AuthContext';
 import AppLayout from '@/components/layout/AppLayout';
 
 export const metadata: Metadata = {
-  title: 'CineStream',
+  title: 'PlayMZ',
   description: 'Your world of movies.',
 };
 

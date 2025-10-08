@@ -11,7 +11,7 @@ export default async function Home() {
         Trending Now
       </h1>
 
-      <MovieContent movies={movies} />
+      <MovieContent movies={movies} showTrending={true} />
     </div>
   );
 }

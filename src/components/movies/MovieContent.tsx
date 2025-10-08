@@ -47,7 +47,6 @@ export default function MovieContent({ movies, showTrending = true }: MovieConte
       )}
 
       <div>
-        {!showTrending && <FilteredMovieList movies={movies} />}
         {showTrending && (
           <>
             <h2 className="font-headline text-2xl font-bold mb-4">
@@ -56,6 +55,7 @@ export default function MovieContent({ movies, showTrending = true }: MovieConte
             <FilteredMovieList movies={movies} />
           </>
         )}
+        {!showTrending && <FilteredMovieList movies={movies} />}
       </div>
     </>
   );

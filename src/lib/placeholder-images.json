@@ -7,10 +7,22 @@
       "imageHint": "sci-fi thriller"
     },
     {
+      "id": "movie_hero_1",
+      "description": "Hero image for Inception",
+      "imageUrl": "https://picsum.photos/seed/h1/1280/720",
+      "imageHint": "cityscape dream"
+    },
+    {
       "id": "movie_poster_2",
       "description": "Poster for The Dark Knight",
       "imageUrl": "https://picsum.photos/seed/2/500/750",
       "imageHint": "superhero action"
+    },
+    {
+      "id": "movie_hero_2",
+      "description": "Hero image for The Dark Knight",
+      "imageUrl": "https://picsum.photos/seed/h2/1280/720",
+      "imageHint": "gotham city"
     },
     {
       "id": "movie_poster_3",
@@ -19,16 +31,34 @@
       "imageHint": "space exploration"
     },
     {
+      "id": "movie_hero_3",
+      "description": "Hero image for Interstellar",
+      "imageUrl": "https://picsum.photos/seed/h3/1280/720",
+      "imageHint": "wormhole space"
+    },
+    {
       "id": "movie_poster_4",
       "description": "Poster for Parasite",
       "imageUrl": "https://picsum.photos/seed/4/500/750",
       "imageHint": "dark comedy"
     },
     {
+      "id": "movie_hero_4",
+      "description": "Hero image for Parasite",
+      "imageUrl": "https://picsum.photos/seed/h4/1280/720",
+      "imageHint": "modern house"
+    },
+    {
       "id": "movie_poster_5",
       "description": "Poster for The Matrix",
       "imageUrl": "https://picsum.photos/seed/5/500/750",
       "imageHint": "cyberpunk action"
+    },
+    {
+      "id": "movie_hero_5",
+      "description": "Hero image for The Matrix",
+      "imageUrl": "https://picsum.photos/seed/h5/1280/720",
+      "imageHint": "digital rain"
     },
     {
       "id": "movie_poster_6",
